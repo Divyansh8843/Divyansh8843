@@ -124,7 +124,7 @@ Always open to internships, full-time opportunities, open-source contributions, 
 
 <a href="https://divyansh-portfolio-web.vercel.app">
 <img src="https://cdn.simpleicons.org/googlechrome/0A66C2"
-     width="22"
+     width="52"
      alt="Website" />
 </a>
 
