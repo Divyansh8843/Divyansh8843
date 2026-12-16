@@ -64,16 +64,18 @@ I specialize in building scalable, production-ready web applications using moder
 
 ---
 
+
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Divyansh8843&show_icons=true&theme=tokyonight&hide_border=true" alt="Divyansh's GitHub Stats" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Divyansh8843&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://gitshine.com/api?username=Divyansh8843&show_icons=true&theme=tokyonight&hide_border=true" alt="Divyansh's GitHub Stats" />
+  <img src="https://gitshine.com/api/top-langs/?username=Divyansh8843&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Divyansh8843&theme=dark&hide_border=true&short_numbers=true" />
+  <img src="https://streak-stats.demolab.com/?user=Divyansh8843&theme=tokyonight&hide_border=true&short_numbers=true" alt="GitHub Streak Stats" />
 </div>
+
 
 ## 📊 Contribution Graph
 
@@ -121,10 +123,9 @@ Always open to internships, full-time opportunities, open-source contributions, 
 </a>
 
 <a href="https://divyansh-portfolio-web.vercel.app">
- <img src="https://api.iconify.design/mdi:web.svg?color=%230A66C2"
-       width="52"
-       height="52"
-       alt="Portfolio"/>
+<img src="https://cdn.simpleicons.org/googlechrome/0A66C2"
+     width="22"
+     alt="Website" />
 </a>
 
 <a href="https://leetcode.com/u/Divyansh8817/">
