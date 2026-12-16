@@ -77,9 +77,21 @@ I specialize in building scalable, production-ready web applications using moder
 </div>
 
 
-## 📊 Contribution Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Divyansh8843&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+## 🐍 Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Divyansh8843/Divyansh8843/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Divyansh8843/Divyansh8843/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Divyansh8843/Divyansh8843/output/github-contribution-grid-snake.svg"
+      width="100%">
+  </picture>
+</div>
+
 
 ## 💭 Daily Developer Quote
 
